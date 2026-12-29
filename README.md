@@ -98,13 +98,13 @@ git clone https://github.com/zou0613/bingo.git ~/.agents/skills/bingo
 ## 工作方式
 
 ```mermaid
-flowchart LR
+flowchart TD
     A[一个模糊的想法] --> B[问清你想要什么]
     B --> C[挖出你没留意的线索]
     C --> D[一次定一件事]
     D --> E{照着能动手了吗}
     E -- 还不能 --> C
-    E -- 能 --> F[目标、步骤、<br>要验证的事]
+    E -- 能 --> F[一份方案：目标、步骤、要验证的事]
 ```
 
 每次提问前，它会在心里过四遍：
